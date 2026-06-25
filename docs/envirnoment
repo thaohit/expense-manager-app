@@ -1,0 +1,32 @@
+frontend
+
+npm create vite@latest frontend
+npm install @mui/material @emotion/react @emotion/styled
+npm install react-router-dom
+npm install zustand
+npm install axios
+npm install @tanstack/react-query
+npm install react-hook-form
+npm install zod
+
+
+backend
+
+npm init -y
+npm install express cors dotenv
+npm install bcrypt jsonwebtoken
+npm install zod
+npm install @prisma/client
+
+Dev dependencies:
+    npm install -D typescript ts-node-dev
+    npm install -D @types/node
+    npm install -D @types/express
+    npm install -D @types/bcrypt
+    npm install -D @types/jsonwebtoken
+    npm install -D prisma
+
+Init TS:
+    npx tsc --init
+Init Prisma:
+    npx prisma init
