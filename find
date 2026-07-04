@@ -1,0 +1,87 @@
+app.ts
+    import express from "express";
+    import cors from "cors";
+
+    import routes from "./routes";
+    import { errorMiddleware } from "./middlewares/error.middleware";
+    import { notFoundMiddleware } from "./middlewares/notFound.middleware";
+
+    const app = express();
+
+    app.use(cors());
+    app.use(express.json());
+
+    app.use("/api", routes);
+
+    app.use(notFoundMiddleware);
+    app.use(errorMiddleware);
+
+    export default app;
+
+
+server.ts
+    import app from "./app";
+    import { env } from "./config/env";
+
+    app.listen(env.PORT, () => {
+    console.log(`Server running on port ${env.PORT}`);
+    });
+
+index.ts
+    import { Router } from "express";
+    import healthRoutes from "./health.routes";
+
+    const router = Router();
+
+    router.use("/health", healthRoutes);
+
+    export default router;
+
+notFound.middleware.ts
+    /**
+     * @file notFound.middleware.ts
+     * @description Đây là một middleware xử lý lỗi 404 trong ứng dụng Express.
+     * * Nó được sử dụng để bắt các yêu cầu đến các route không tồn tại và trả về phản hồi lỗi 404 với thông tin lỗi chuẩn hóa.
+     * @author Anh Hit
+     * @module middlewares/notFound.middleware
+     */
+    import { Request, Response } from "express";
+
+    export const notFoundMiddleware = (
+    req: Request,
+    res: Response
+    ) => {
+    return res.status(404).json({
+        success: false,
+        error: {
+        code: "NOT_FOUND",
+        message: "Route not found",
+        },
+    });
+    };
+
+health.routes.ts
+    import { Router } from "express";
+    import { getHealth } from "../controllers/health.controller";
+
+    const router = Router();
+
+    router.get("/", getHealth);
+
+    export default router;
+
+health.controller.ts
+    import { Request, Response } from "express";
+    import { successResponse } from "../utils/response";
+
+    export const getHealth = (
+    req: Request,
+    res: Response
+    ) => {
+    return res.json(
+        successResponse({
+        status: "OK",
+        timestamp: new Date(),
+        })
+    );
+    };

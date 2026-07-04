@@ -4,10 +4,108 @@
 // Get a free hosted Postgres database in seconds: `npx create-db`
 
 generator client {
-  provider = "prisma-client"
-  output   = "../generated/prisma"
+  provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "postgresql"
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+//enum CategoryType {
+//  expense
+//  income
+//}
+
+//enum Currency {
+//  JPY
+//  USD
+//  VND
+//}
+
+//enum AuthProvider {
+//  local
+//  google
+//}
+
+//categoryType String
+//currency     String
+//authProvider String
+
+model User {
+  id            Int      @id @default(autoincrement())
+  email         String   @unique
+  passwordHash  String?  @map("password_hash")
+  googleId      String?  @unique @map("google_id")
+  authProvider  String   @default("local") @map("auth_provider")
+
+  name          String
+  avatarUrl     String?  @map("avatar_url")
+  currency      String   @default("JPY")
+
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  expenses      Expense[]
+  categories    Category[]
+  payments      Payment[]
+
+  @@map("users")
+}
+
+model Category {
+  categoryId    Int           @id @default(autoincrement()) @map("category_id")
+  userId        Int           @map("user_id")
+  categoryName  String        @map("category_name")
+  categoryType  String        @map("category_type")
+
+  icon          String?
+  color         String?
+  priority      Int           @default(0)
+  note          String        @default("")
+
+  createdAt     DateTime      @default(now()) @map("created_at")
+
+  user          User          @relation(fields: [userId], references: [id])
+  expenses      Expense[]
+
+  @@unique([userId, categoryName])
+  @@map("categories")
+}
+
+model Payment {
+  paymentId      Int       @id @default(autoincrement()) @map("payment_id")
+  userId         Int       @map("user_id")
+  paymentMethod  String    @map("payment_method")
+
+  createdAt      DateTime  @default(now()) @map("created_at")
+
+  user           User      @relation(fields: [userId], references: [id])
+  expenses       Expense[]
+
+  @@unique([userId, paymentMethod])
+  @@map("payments")
+}
+
+model Expense {
+  expenseId   Int       @id @default(autoincrement()) @map("expense_id")
+  userId      Int       @map("user_id")
+  expenseDate DateTime  @map("date")
+  categoryId  Int       @map("category_id")
+  amount      Int
+  note        String    @default("")
+  paymentId   Int       @map("payment_id")
+
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+
+  user        User      @relation(fields: [userId], references: [id])
+  category    Category  @relation(fields: [categoryId], references: [categoryId])
+  payment     Payment   @relation(fields: [paymentId], references: [paymentId])
+
+  @@index([userId])
+  @@index([expenseDate])
+  @@index([userId, expenseDate])
+
+  @@map("expenses")
 }

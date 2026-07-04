@@ -1,0 +1,26 @@
+PROJECT CONTEXT:
+Đọc docs/codex-master-prompt.md
+
+SPRINT:
+Sprint 2 Authentication
+
+TASK:
+Tạo auth validator bằng zod.
+
+YÊU CẦU:
+Tạo file:
+src/validators/auth.validator.ts
+
+Cần 2 schema:
+
+registerSchema:
+- name required
+- email phải đúng format email
+- password tối thiểu 6 ký tự
+
+loginSchema:
+- email required
+- password required
+
+OUTPUT:
+Giải thích approach và generate full code.

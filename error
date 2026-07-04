@@ -1,0 +1,18 @@
+sudo rm -rf /Library/PostgreSQL
+    Password:
+    rm: /Library/PostgreSQL/15/Library/Preferences: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Mail: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Containers/com.apple.ImageIO.imageimporter/.com.apple.containermanagerd.metadata.plist: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Containers/com.apple.ImageIO.imageimporter: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Containers/com.apple.CoreSpotlight.ImportExtension/.com.apple.containermanagerd.metadata.plist: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Containers/com.apple.CoreSpotlight.ImportExtension: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Containers/com.apple.PDFKit.PDFImporter/.com.apple.containermanagerd.metadata.plist: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Containers/com.apple.PDFKit.PDFImporter: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Containers: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/ContainerManager: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Caches/com.apple.containermanagerd: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library/Caches: Operation not permitted
+    rm: /Library/PostgreSQL/15/Library: Operation not permitted
+    rm: /Library/PostgreSQL/15: Operation not permitted
+    rm: /Library/PostgreSQL: Operation not permitted
+

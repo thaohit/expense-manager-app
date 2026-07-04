@@ -1,0 +1,91 @@
+Đọc các file sau trước khi code:
+
+- docs/roadmap.md
+- docs/db.md
+- docs/api.md
+- docs/backend-architecture.md
+- docs/validation-rules.md
+- docs/coding-rules.md
+
+Context:
+- Project: Expense Manager App
+- Current sprint: Sprint 2 (Authentication)
+- Backend stack: Express + TypeScript + Prisma + SQLite
+- Architecture:
+  Route -> Validator -> Controller -> Service -> Prisma
+
+Task:
+Implement Register API
+
+API Spec:
+POST /api/auth/register
+
+Request:
+```json
+{
+  "name": "Thao",
+  "email": "test@gmail.com",
+  "password": "123456"
+}
+```
+
+Requirements:
+1. Follow existing architecture strictly
+2. Create only missing files
+3. Do not modify unrelated files
+4. Use Zod validation
+5. Password must be hashed using bcrypt
+6. Generate JWT token after successful registration
+7. Return standardized response format
+8. Prevent duplicate email registration
+9. No `any`
+10. Explain implementation plan before writing code
+
+Files expected:
+- src/routes/auth.routes.ts
+- src/controllers/auth.controller.ts
+- src/services/auth.service.ts
+- src/validators/auth.validator.ts
+
+Expected response:
+```json
+{
+  "success": true,
+  "data": {
+    "user": {
+      "id": 1,
+      "name": "Thao",
+      "email": "test@gmail.com"
+    },
+    "token": "jwt_token"
+  }
+}
+```
+
+
+Đọc các file sau trước khi code:
+
+- docs/roadmap2.md
+- docs/db.md
+- docs/api.md
+- docs/backend-architecture.md
+- docs/validation-rules.md
+- docs/coding-rules.md
+- docs/frontend-architecture.md
+
+Yêu cầu 
+
+
+
+1. Tuân thủ nghiêm ngặt kiến ​​trúc hiện có
+2. Chỉ tạo các tệp còn thiếu
+3. Không sửa đổi các tệp không liên quan
+4. Sử dụng Zod để xác thực dữ liệu
+5. Mật khẩu phải được băm bằng bcrypt
+6. Tạo JWT token sau khi đăng ký thành công
+7. Trả về định dạng phản hồi chuẩn hóa
+8. Ngăn chặn đăng ký trùng lặp email
+9. Không sử dụng kiểu `any`
+10. Giải thích kế hoạch triển khai trước khi viết mã
+11. Viết comment khi triển khai code
+12. Khi hoàn thành xong mỗi sprint thì hãy viết "=> OK"

@@ -1,0 +1,32 @@
+PROJECT CONTEXT:
+Đọc docs/codex-master-prompt.md
+
+TASK:
+Tạo auth service.
+
+YÊU CẦU:
+Tạo file:
+src/services/auth.service.ts
+
+Functions:
+1. register
+2. login
+
+register:
+- check duplicate email
+- hash password bằng bcrypt
+- create user trong prisma
+- return safe user object
+
+login:
+- find user by email
+- compare password
+- generate JWT
+- return token + user
+
+Sử dụng:
+- bcrypt
+- jsonwebtoken
+- prisma client
+
+Không return passwordHash.

@@ -1,0 +1,19 @@
+PROJECT CONTEXT:
+Expense Manager App backend
+
+VẤN ĐỀ:
+API bị lỗi 500.
+
+EXPECTED:
+Register thành công.
+
+ACTUAL:
+[paste error]
+
+FILES LIÊN QUAN:
+[paste code]
+
+TASK:
+1. Tìm root cause
+2. Giải thích tại sao lỗi
+3. Đưa cách fix
