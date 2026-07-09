@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "User 1",
+    "email": "user1@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:45.727Z",
+    "updatedAt": "2026-07-02T14:51:45.727Z"
+  },
+  {
+    "id": 2,
+    "name": "User 2",
+    "email": "user2@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:45.816Z",
+    "updatedAt": "2026-07-02T14:51:45.816Z"
+  },
+  {
+    "id": 3,
+    "name": "User 3",
+    "email": "user3@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:45.903Z",
+    "updatedAt": "2026-07-02T14:51:45.903Z"
+  },
+  {
+    "id": 4,
+    "name": "User 4",
+    "email": "user4@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:45.988Z",
+    "updatedAt": "2026-07-02T14:51:45.988Z"
+  },
+  {
+    "id": 5,
+    "name": "User 5",
+    "email": "user5@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:46.137Z",
+    "updatedAt": "2026-07-02T14:51:46.137Z"
+  },
+  {
+    "id": 6,
+    "name": "User 6",
+    "email": "user6@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:46.221Z",
+    "updatedAt": "2026-07-02T14:51:46.221Z"
+  },
+  {
+    "id": 7,
+    "name": "User 7",
+    "email": "user7@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:46.307Z",
+    "updatedAt": "2026-07-02T14:51:46.307Z"
+  },
+  {
+    "id": 8,
+    "name": "User 8",
+    "email": "user8@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:46.392Z",
+    "updatedAt": "2026-07-02T14:51:46.392Z"
+  },
+  {
+    "id": 9,
+    "name": "User 9",
+    "email": "user9@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:46.482Z",
+    "updatedAt": "2026-07-02T14:51:46.482Z"
+  },
+  {
+    "id": 10,
+    "name": "User 10",
+    "email": "user10@example.com",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-02T14:51:46.568Z",
+    "updatedAt": "2026-07-02T14:51:46.568Z"
+  },
+  {
+    "id": 11,
+    "name": "Seed User",
+    "email": "seed@test.local",
+    "authProvider": "local",
+    "avatarUrl": null,
+    "currency": "JPY",
+    "createdAt": "2026-07-05T06:48:13.457Z",
+    "updatedAt": "2026-07-05T06:48:13.457Z"
+  }
+]

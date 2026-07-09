@@ -1,0 +1,68 @@
+[
+  {
+    "categoryId": 1,
+    "userId": 11,
+    "categoryName": "Food",
+    "categoryType": "expense",
+    "icon": null,
+    "color": null,
+    "priority": 0,
+    "note": "",
+    "createdAt": "2026-07-05T06:48:13.459Z"
+  },
+  {
+    "categoryId": 2,
+    "userId": 11,
+    "categoryName": "Transport",
+    "categoryType": "expense",
+    "icon": null,
+    "color": null,
+    "priority": 0,
+    "note": "",
+    "createdAt": "2026-07-05T06:48:13.461Z"
+  },
+  {
+    "categoryId": 3,
+    "userId": 11,
+    "categoryName": "Groceries",
+    "categoryType": "expense",
+    "icon": null,
+    "color": null,
+    "priority": 0,
+    "note": "",
+    "createdAt": "2026-07-05T06:48:13.462Z"
+  },
+  {
+    "categoryId": 4,
+    "userId": 11,
+    "categoryName": "Entertainment",
+    "categoryType": "expense",
+    "icon": null,
+    "color": null,
+    "priority": 0,
+    "note": "",
+    "createdAt": "2026-07-05T06:48:13.463Z"
+  },
+  {
+    "categoryId": 5,
+    "userId": 11,
+    "categoryName": "Salary",
+    "categoryType": "income",
+    "icon": null,
+    "color": null,
+    "priority": 0,
+    "note": "",
+    "createdAt": "2026-07-05T06:48:13.464Z"
+  },
+  {
+    "categoryId": 6,
+    "userId": 11,
+    "categoryName": "Bonus",
+    "categoryType": "income",
+    "icon": null,
+    "color": null,
+    "priority": 0,
+    "note": "",
+    "createdAt": "2026-07-05T06:48:13.465Z"
+  }
+]

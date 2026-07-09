@@ -285,7 +285,7 @@ Learning Goals:
 
 ## Sprint 4 — Payment Methods
 
-Status: TODO
+Status: DONE
 
 Goal:
 
@@ -329,10 +329,10 @@ Learning Goals:
 - Resource ownership checks
 
 ---
-
+=> OK
 ## Sprint 5 — Expense CRUD
 
-Status: TODO
+Status: DONE
 
 Goal:
 
@@ -392,7 +392,7 @@ Learning Goals:
 
 ## Sprint 6 — Backend Analytics
 
-Status: TODO
+Status: DONE
 
 Goal:
 
@@ -432,7 +432,7 @@ Learning Goals:
 
 ## Sprint 7 — Frontend Foundation
 
-Status: TODO
+Status: DONE
 
 Goal:
 
@@ -468,6 +468,7 @@ Learning Goals:
 - Auth state management
 
 ---
+=> OK
 
 ## Sprint 8 — Authentication UI
 

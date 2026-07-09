@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  frontend-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install deps
+        run: |
+          cd frontend
+          npm ci
+          npx playwright install --with-deps
+      - name: Run unit tests
+        run: |
+          cd frontend
+          npm run test --silent
+      - name: Build frontend
+        run: |
+          cd frontend
+          npm run build --silent
+      - name: Run preview server and E2E
+        run: |
+          cd frontend
+          npx vite preview --port 5173 &
+          npx playwright test --config=e2e/playwright.config.ts --project=chromium
+*** End Patch
